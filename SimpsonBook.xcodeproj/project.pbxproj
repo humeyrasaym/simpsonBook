@@ -13,6 +13,8 @@
 		335C609129473BA50032BF71 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 335C608F29473BA50032BF71 /* Main.storyboard */; };
 		335C609329473BA60032BF71 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 335C609229473BA60032BF71 /* Assets.xcassets */; };
 		335C609629473BA60032BF71 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 335C609429473BA60032BF71 /* LaunchScreen.storyboard */; };
+		335C609E294745F60032BF71 /* detailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335C609D294745F60032BF71 /* detailsVC.swift */; };
+		335C60A029474E320032BF71 /* Simpsons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335C609F29474E320032BF71 /* Simpsons.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +26,8 @@
 		335C609229473BA60032BF71 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		335C609529473BA60032BF71 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		335C609729473BA60032BF71 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		335C609D294745F60032BF71 /* detailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = detailsVC.swift; sourceTree = "<group>"; };
+		335C609F29474E320032BF71 /* Simpsons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Simpsons.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +63,8 @@
 				335C608929473BA50032BF71 /* AppDelegate.swift */,
 				335C608B29473BA50032BF71 /* SceneDelegate.swift */,
 				335C608D29473BA50032BF71 /* ViewController.swift */,
+				335C609D294745F60032BF71 /* detailsVC.swift */,
+				335C609F29474E320032BF71 /* Simpsons.swift */,
 				335C608F29473BA50032BF71 /* Main.storyboard */,
 				335C609229473BA60032BF71 /* Assets.xcassets */,
 				335C609429473BA60032BF71 /* LaunchScreen.storyboard */,
@@ -139,8 +145,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				335C608E29473BA50032BF71 /* ViewController.swift in Sources */,
+				335C609E294745F60032BF71 /* detailsVC.swift in Sources */,
 				335C608A29473BA50032BF71 /* AppDelegate.swift in Sources */,
 				335C608C29473BA50032BF71 /* SceneDelegate.swift in Sources */,
+				335C60A029474E320032BF71 /* Simpsons.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
